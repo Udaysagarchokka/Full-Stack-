@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop</title>
+</head>
+<body>
+    <div style="
+ 	 position:fixed;
+ 	 inset:0;
+ 	 background:url('back.jpg') center/cover no-repeat;
+  	filter:blur(15px);
+  	transform:scale(1.1);
+  	z-index:-1;
+	"></div>
+
+    <header>
+        <h1>OG Stores</h1>
+        <nav>
+            <input type="search" placeholder="Search products...">
+            <button>Search</button>
+        </nav>
+    </header>
+
+    <hr>
+
+    <div style="display: flex;">
+        <aside>
+            <h2>Filter Products</h2>
+            <form>
+
+                <section>
+                    <h3>Price Range</h3>
+                    <input type="range" id="price" name="price" min="0" max="1000" step="50">
+                    <div>
+                        <label for="min-price">Min: $0</label>
+                        <label for="max-price">Max: $4000</label>
+                    </div>
+                </section>
+
+                <br>
+
+                <section>
+                    <h3>Color</h3>
+                    <input type="checkbox" id="color1" name="color" value="red"> <label for="color1">Silver</label><br>
+                    <input type="checkbox" id="color2" name="color" value="blue"> <label for="color2">Blue</label><br>
+                    <input type="checkbox" id="color3" name="color" value="green"> <label for="color3">Green</label><br>
+                    <input type="checkbox" id="color4" name="color" value="black"> <label for="color4">Black</label>
+                </section>
+
+                <br>
+
+                <section>
+                    <h3>Brand</h3>
+                    <select name="brands" id="brand-select" multiple>
+                        <option value="nike">Cloumbus</option>
+                        <option value="adidas">Fastrack</option>
+                        <option value="puma">Lenovo</option>
+                        <option value="reebok">Racist</option>
+                    </select>
+                    <p><small>(Hold Ctrl/Cmd to select multiple)</small></p>
+                </section>
+
+                <br>
+
+                <section>
+                    <h3>Customer Rating</h3>
+                    <input type="radio" id="4star" name="rating" value="4">
+                    <label for="4star">4 Stars & Up</label><br>
+                    <input type="radio" id="3star" name="rating" value="3">
+                    <label for="3star">3 Stars & Up</label><br>
+                    <input type="radio" id="2star" name="rating" value="2">
+                    <label for="2star">2 Stars & Up</label>
+                </section>
+
+                <br>
+
+                <button type="reset">Clear All Filters</button>
+                <button type="submit">Apply Filters</button>
+            </form>
+        </aside>
+
+        <main>
+            <header>
+                <h2>Products (Showing 124 items)</h2>
+                <label for="sort">Sort by:</label>
+                <select id="sort">
+                    <option value="newest">Newest</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                </select>
+            </header>
+
+            <section>
+                <article>
+                    <img src="shoe.jpg" width="240" height="240" alt="Product Image">
+                    <h4>Running Shoes by Columbus</h4>
+                    <p>Brand: CLB | Color: Blue</p>
+                    <p><strong>$83.00</strong></p>
+                    <p>Rating: ★★★★ (4/5)</p>
+                    <button>Add to Cart</button>
+                </article>
+            </section><section>
+                <article>
+                    <img src="watch.jpg" width="240" height="240" alt="Product Image">
+                    <h4>Fastrack Limited Edition</h4>
+                    <p>Brand: Fastrack | Color: Silver</p>
+                    <p><strong>$300.08</strong></p>
+                    <p>Rating: ★★★★★ (5/5)</p>
+                    <button>Add to Cart</button>
+                </article>
+            </section><section>
+                <article>
+                    <img src="Thinkpad.jpg" width="240" height="240" alt="Product Image">
+                    <h4>Lenovo ThinkPad P1 Gen 2 Laptop</h4>
+                    <p>Brand: Lenovo | Color: Black</p>
+                    <p><strong>$3500.00</strong></p>
+                    <p>Rating: ★★★★★ (5/5)</p>
+                    <button>Add to Cart</button>
+                </article>
+            </section>
+	    <section>
+                <article>
+                    <img src="test.jpg" width="240" height="240" alt="Product Image">
+                    <h4>Not For Sale</h4>
+                    <p>Brand: Unknown | Color: Don't be a Racist</p>
+                    <p><strong>$Error: Cannot Fetch the Price</strong></p>
+                    <p>Rating: ★★★★★ (10/5)</p>
+                    <button>Add to Cart</button>
+                </article>
+            </section>
+	    <section>
+                <article>
+                    <img src="test1.png" alt="Product Image">
+                    <h4>Not For Sale</h4>
+                    <p>Brand: Racist | Color: Fair & Lovely Batch</p>
+                    <p><strong>$Error: Cannot Fetch the Price</strong></p>
+                    <p>Rating: ★★★★★ (9/5)</p>
+                    <button>Add to Cart</button>
+                </article>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Layout Configurations</title>
+    <style>        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+        }
+
+        /* Header & Nav */
+        header {
+            background: #333;
+            color: #fff;
+            padding: 1rem;
+        }
+
+            header nav ul {
+                display: flex;
+                list-style: none;
+                gap: 20px;
+            }
+
+            header a {
+                color: white;
+                text-decoration: none;
+            }
+
+        /* 1. Fixed Sidebar Layout (Using Flex or Grid) */
+        #sidebar-layout-container {
+            display: flex;
+            min-height: 60vh;
+        }
+
+        aside {
+            width: 250px;
+            background: #ddd;
+            padding: 20px;
+            border-right: 1px solid #ccc;
+            /* To make it truly "fixed" on scroll, you could add:
+       position: sticky; top: 0; height: 100vh; */
+        }
+
+        main {
+            flex: 1;
+            padding: 20px;
+            background: white;
+        }
+
+        /* 2. Grid-Based Configuration (3-Column Layout) */
+        #grid-layout-container {
+            padding: 40px 20px;
+        }
+
+        .grid-wrapper {
+            display: grid;
+            /* This creates a responsive grid that fits as many 300px columns as possible */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+            .card img {
+                width: 100%;
+                height: auto;
+                border-radius: 4px;
+            }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+        </style>
+</head>
+<body>
+
+    <header>
+        <h1>Site Title</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Grid Layout</a></li>
+                <li><a href="#">Sidebar Layout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="sidebar-layout-container">
+        <aside>
+            <h2>Sidebar Navigation</h2>
+            <nav>
+                <ul>
+                    <li><a href="#section1">Dashboard</a></li>
+                    <li><a href="#section2">Profile</a></li>
+                    <li><a href="#section3">Settings</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main>
+            <section id="section1">
+                <h2>Main Content Area</h2>
+                <article>
+                    <h3>Article Title</h3>
+                    <p>This section represents the primary content flow next to a fixed sidebar.</p>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <hr>
+
+    <section id="grid-layout-container">
+        <header>
+            <h2>Grid-Based Content</h2>
+            <p>The following items are structured for a CSS Grid or Flexbox display.</p>
+        </header>
+
+        <section class="grid-wrapper">
+            <article class="card">
+                <figure>
+                    <img src="placeholder1.jpg" alt="Description">
+                    <figcaption>Card 1 Image</figcaption>
+                </figure>
+                <h3>Grid Item 1</h3>
+                <p>Content for the first grid element.</p>
+            </article>
+
+            <article class="card">
+                <figure>
+                    <img src="placeholder2.jpg" alt="Description">
+                    <figcaption>Card 2 Image</figcaption>
+                </figure>
+                <h3>Grid Item 2</h3>
+                <p>Content for the second grid element.</p>
+            </article>
+
+            <article class="card">
+                <figure>
+                    <img src="placeholder3.jpg" alt="Description">
+                    <figcaption>Card 3 Image</figcaption>
+                </figure>
+                <h3>Grid Item 3</h3>
+                <p>Content for the third grid element.</p>
+            </article>
+        </section>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Semantic Design Demo</p>
+        <address>
+            Contact us at <a href="mailto:info@example.com">info@example.com</a>
+        </address>
+    </footer>
+
+</body>
+</html>

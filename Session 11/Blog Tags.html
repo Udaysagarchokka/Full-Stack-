@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Draft Media Platform</title>
+</head>
+<body>
+
+    <header>
+        <h1>MediaBlog Pro</h1>
+        <nav>
+            <ul>
+                <li><a href="#video-feed">Video Streams</a></li>
+                <li><a href="#blog-posts">Articles</a></li>
+                <li><a href="#audio-library">Audio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="video-feed">
+            <h2>Katteramma Koduku</h2>
+            <video id="main-video" width="640" height="360" controls poster="thumbnail.jpg">
+                <source src="test.mp4" type="video/mp4">
+                <track kind="captions" src="subs_en.vtt" srclang="en" label="English">
+                Your browser does not support the video tag.
+            </video>
+            <div>
+                <button type="button">Picture-in-Picture</button>
+                <button type="button">Share Stream</button>
+            </div>
+        </section>
+
+        <hr>
+
+        <article id="blog-posts">
+            <header>
+                <h2>The Evolution of Digital Media</h2>
+                <p>Published on: <time datetime="2024-05-20">Feb 02, 2026</time> by ReelSyntax</p>
+            </header>
+
+            <section>
+                <p>This blog post integrates deep-dive text with relevant media controls. It consist of a 5 Seconds Viddeo From SALAAR Movie</p>
+
+                <aside>
+                    <h3>Listen to this Article</h3>
+                    <audio id="blog-audio" controls>
+                        <source src="article-narration.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div>
+                        <label for="speed">Playback Speed:</label>
+                        <select id="speed">
+                            <option value="0.5">0.5x</option>
+                            <option value="1" selected>1.0x</option>
+                            <option value="1.5">1.5x</option>
+                            <option value="2">2.0x</option>
+                        </select>
+                    </div>
+                </aside>
+
+                <p>All Rights to this Audio are given to Youtube Channel called ReelSyntax and  composer Uday Ch.</p>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <section id="global-player">
+            <strong>Now Playing:</strong> <span>Podcast Episode #12</span>
+
+            <audio id="persistent-audio" src="podcast.mp3"></audio>
+
+            <button type="button">Rewind 15s</button>
+            <button type="button" id="play-pause">Play</button>
+            <button type="button">Fast Forward 15s</button>
+
+            <label for="volume">Volume:</label>
+            <input type="range" id="volume" min="0" max="100" value="80">
+        </section>
+    </footer>
+
+</body>
+</html>
