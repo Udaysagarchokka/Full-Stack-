@@ -1,5 +1,5 @@
-const collegeFriends = ['Vybhav', 'Mallu', 'Bahallari'];
-const workFriends = ['K.V.Vybhav', 'R.Navaneeth', 'S.Bhalari Bro'];
+const collegeFriends = ['Vybhav', 'Mallu', 'Bahallari', 'likitesh bhai'];
+const workFriends = ['K.V.Vybhav', 'R.Navaneeth', 'S.Bhalari Bro', 'P.Likitish'];
 
 const partyList = ['Uday', ...collegeFriends, ...workFriends];
 
